@@ -2,9 +2,6 @@
 
 namespace App\Tests;
 
-use App\OrderService;
-use App\RunPayment;
-use Ecotone\Lite\EcotoneLite;
 use PHPUnit\Framework\Attributes\Test;
 use Symfony\Bundle\FrameworkBundle\Test\KernelTestCase;
 
